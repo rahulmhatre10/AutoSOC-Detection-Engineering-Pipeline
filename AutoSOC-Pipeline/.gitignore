@@ -1,0 +1,4 @@
+.env
+logs/*.evtx
+tools/
+__pycache__/

@@ -1,0 +1,39 @@
+Xsession: X session started for kali at Fri Dec  4 12:09:14 UTC 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/kali/.Xauthority
+localuser:kali being added to access control list
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+VirtualBox Additions disabled, not in a Virtual Machine
+/usr/bin/x-session-manager: X server already running on display :0
+/usr/bin/iceauth:  creating new authority file /run/user/1000/ICEauthority
+xfce4-session-Message: 12:09:14.578: SSH authentication agent is already running
+gpg-agent: a gpg-agent is already running - not starting a new one
+
+(xfwm4:7141): xfwm4-WARNING **: 12:09:15.051: Unsupported GL renderer (llvmpipe (LLVM 15.0.7, 256 bits)).
+
+** (wrapper-2.0:7206): WARNING **: 12:09:16.732: No outputs have backlight property
+Xfce power manager is not running
+Failure: No such entity
+Xfce Power Manager: Another power manager is already running
+
+** (xiccd:7301): WARNING **: 12:09:18.445: EDID is empty
+Another notification daemon is running, exiting
+Another notification daemon is running, exiting
+blueman-applet 12.09.19 WARNING  PluginManager:151 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+blueman-applet 12.09.19 WARNING  PluginManager:151 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+
+(xfce4-power-manager:7244): xfce4-power-manager-WARNING **: 12:09:20.110: could not map keysym 1008ffa8 to keycode
+
+
+(vmware-user:7315): Gtk-WARNING **: 12:09:20.181: gtk_disable_setlocale() must be called before gtk_init()
+blueman-applet 12.09.20 WARNING  DiscvManager:119 update_menuitems: warning: Adapter is None
+
+** (xfce4-power-manager:7244): WARNING **: 12:09:20.259: No outputs have backlight property
+
+(xfce4-power-manager:7244): xfce4-power-manager-WARNING **: 12:09:20.298: Failed to get keyboard max brightness level : GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/UPower/KbdBacklight”
+Using a variable-width font in the terminal.  This may cause performance degradation and display/alignment errors.
+Using a variable-width font in the terminal.  This may cause performance degradation and display/alignment errors.
+Using a variable-width font in the terminal.  This may cause performance degradation and display/alignment errors.
